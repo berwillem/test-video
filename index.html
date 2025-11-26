@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>You've Been Hacked</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background: #000;
+        color: #ff3333;
+        font-family: "Courier New", monospace;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 350px;
+        animation: glitch 1.5s infinite;
+      }
+
+      h1 {
+        font-size: 2rem;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+      }
+
+      p {
+        font-size: 1.1rem;
+        color: #fff;
+        margin-top: 0;
+      }
+
+      @keyframes glitch {
+        0% {
+          text-shadow: 2px 0 red, -2px 0 blue;
+        }
+        20% {
+          text-shadow: -2px 0 red, 2px 0 blue;
+        }
+        40% {
+          text-shadow: 2px 0 blue, -2px 0 red;
+        }
+        60% {
+          text-shadow: -2px 0 blue, 2px 0 red;
+        }
+        80% {
+          text-shadow: 2px 0 red, -2px 0 blue;
+        }
+        100% {
+          text-shadow: -2px 0 red, 2px 0 blue;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>⚠️ Code and sens You've Been Hacked ⚠️</h1>
+      <p>(matkhafch — rana ngsrou brk.) </p>
+      <p>Always check the link before tapping anything.</p>
+    </div>
+  </body>
+</html>
